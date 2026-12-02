@@ -132,15 +132,6 @@
     .stack b { display: block; color: var(--navy); margin-bottom: 4px; font-family: Montserrat, system-ui, sans-serif; }
     .stack p { color: var(--muted); font-size: 0.97rem; }
 
-    /* Product teaser */
-    .teaser {
-      display: flex; gap: 28px; align-items: center; justify-content: space-between; flex-wrap: wrap;
-      background: #f6fbff; border: 1px solid #cfe3f6; border-left: 5px solid var(--cyan);
-      border-radius: 14px; padding: 28px 32px;
-    }
-    .teaser .tag { color: #0a6e82; font-weight: 700; font-size: 0.75rem; letter-spacing: 1.2px; text-transform: uppercase; }
-    .teaser h3 { font-size: 1.3rem; margin: 4px 0 6px; }
-    .teaser p { color: var(--muted); max-width: 640px; }
 
     /* Contact */
     .contact { background: var(--navy); color: #fff; padding: 80px 0; }
@@ -296,7 +287,7 @@
             <h3 data-lang="es">Arquitectura, Nube y DevOps</h3>
             <p data-lang="en">Distributed systems and high-throughput batch processing, deployed and automated on Azure with reliable CI/CD pipelines.</p>
             <p data-lang="es">Sistemas distribuidos y procesamiento por lotes de alto volumen, desplegados y automatizados en Azure con pipelines CI/CD confiables.</p>
-            <div class="tags"><span>Azure App Service</span><span>Static Web Apps</span><span>Docker</span><span>IIS / Windows Server</span><span>Git</span><span>Azure DevOps</span></div>
+            <div class="tags"><span>Azure App Service</span><span>Static Web Apps</span><span>Docker</span><span>Git</span><span>Azure DevOps</span></div>
           </div>
 
           <div class="card">
@@ -427,28 +418,13 @@
           <div><b data-lang="en">Backend &amp; Systems</b><b data-lang="es">Backend y Sistemas</b><p>C#, ASP.NET Core / MVC, Blazor, Entity Framework Core, LINQ, REST APIs / Swagger, C/C++, Python, Oracle Pro*C, PHP, Bash</p></div>
           <div><b>Frontend</b><p>Angular, TypeScript, JavaScript, jQuery</p></div>
           <div><b data-lang="en">Data &amp; BI</b><b data-lang="es">Datos y BI</b><p>SQL Server (T-SQL, Stored Procedures, Views), SSRS, Oracle, PostgreSQL, Power BI</p></div>
-          <div><b data-lang="en">Cloud, DevOps &amp; QA</b><b data-lang="es">Nube, DevOps y QA</b><p>Azure, Docker, IIS / Windows Server, Azure DevOps, CI/CD, Git, xUnit, NUnit, MSTest, Postman</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PRODUCT TEASER -->
-    <section class="block">
-      <div class="wrap">
-        <div class="teaser">
-          <div>
-            <div class="tag" data-lang="en">Coming soon</div>
-            <div class="tag" data-lang="es">Próximamente</div>
-            <h3>BPX DocuQuery</h3>
-            <p data-lang="en">Ask your documents questions in plain English or Spanish and get answers with the source page attached. Built in-house to show what AI engineering looks like when it's done carefully.</p>
-            <p data-lang="es">Pregúntele a sus documentos en español o inglés y reciba respuestas con la página de origen. Desarrollado en casa para mostrar cómo se ve la ingeniería con IA hecha con cuidado.</p>
-          </div>
+          <div><b data-lang="en">Cloud, DevOps &amp; QA</b><b data-lang="es">Nube, DevOps y QA</b><p>Azure, Docker, Azure DevOps, CI/CD, Git, xUnit, NUnit, MSTest, Postman</p></div>
         </div>
       </div>
     </section>
 
     <!-- FOUNDER -->
-    <section class="block alt" id="founder">
+    <section class="block" id="founder">
       <div class="wrap founder">
         <img src="assets/juan-munoz.jpg" width="600" height="600" loading="lazy"
              data-alt-en="Juan Muñoz, founder of BPX Soft, working at his laptop"
