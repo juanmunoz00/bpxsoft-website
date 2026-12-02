@@ -3,8 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BPX Soft | Software Engineering &amp; Consulting in the Borderplex</title>
-  <meta name="description" content="BPX Soft is a software engineering and consulting firm headquartered in Ciudad Juárez, serving the Borderplex. Senior .NET full-stack development, databases and integration, cloud and DevOps, and technical leadership. / Ingeniería y consultoría de software en Ciudad Juárez.">
+  <title>BPX Soft | Software Development, Manufacturing &amp; IMMEX Solutions in Ciudad Juárez and El Paso</title>
+  <meta name="description" content="BPX Soft: nearshore software development and consulting in Ciudad Juárez, minutes from El Paso. Senior .NET, data and cloud engineering for manufacturing, plus IMMEX Annex 24 discrepancy assessments. / Desarrollo de software nearshore en Ciudad Juárez para manufactura e IMMEX.">
+  <link rel="canonical" href="https://bpxsoft.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BPX Soft">
+  <meta property="og:url" content="https://bpxsoft.com/">
+  <meta property="og:title" content="BPX Soft | Software Development for Manufacturing &amp; IMMEX in Ciudad Juárez and El Paso">
+  <meta property="og:description" content="Nearshore software development and consulting in Ciudad Juárez, minutes from El Paso: .NET, data, cloud, integration and AI for manufacturing and IMMEX companies.">
+  <meta property="og:image" content="https://bpxsoft.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BPX Soft logo: Manufacturing, IMMEX, Integration, AI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bpxsoft.com/assets/og-image.png">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%20role%3D%22img%22%20aria-label%3D%22BPX%20Soft%20favicon%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230B2D5B%22/%3E%3Cg%20transform%3D%22translate%283.24%2015.40%29%20scale%280.62%29%22%3E%3Cpath%20d%3D%22M18%2054A42%2042%200%200%201%2074%2014A260%20260%200%200%200%2018%2054Z%22%20fill%3D%22%23FFFFFF%22/%3E%3Cpath%20d%3D%22M60%205A32%2032%200%200%201%2095%2044A50%2050%200%200%200%2060%205Z%22%20fill%3D%22%23F57C00%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2211%22%20height%3D%2211%22%20fill%3D%22%2319B8D5%22/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,6 +38,7 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    section[id] { scroll-margin-top: 72px; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--ink);
@@ -131,7 +146,7 @@
     .contact { background: var(--navy); color: #fff; padding: 80px 0; }
     .contact h2 { color: #fff; }
     .contact .intro { color: #c9d6e6; }
-    .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 36px; }
+    .contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 36px; }
     .contact-item { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 20px 22px; }
     .contact-item .k { color: var(--orange); font-weight: 700; font-size: 0.78rem; letter-spacing: 1.2px; text-transform: uppercase; }
     .contact-item a, .contact-item span.v { color: #fff; text-decoration: none; font-size: 1.08rem; font-weight: 600; display: block; margin-top: 4px; }
@@ -142,7 +157,7 @@
 
     @media (max-width: 900px) {
       nav a.link { display: none; }
-      .grid-3, .contact-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
       .grid-2, .why, .stack { grid-template-columns: 1fr; }
       .why { gap: 28px; }
     }
@@ -153,6 +168,55 @@
       .card { padding: 22px; }
       .btn { width: 100%; text-align: center; }
     }
+
+    /* Specialty bar */
+    .specialty { color: #5CB0FF; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; font-size: 0.9rem; margin-top: 36px; }
+    .hero .specialty + .trust { margin-top: 10px; }
+
+    /* IMMEX pilot */
+    .pilot {
+      background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--navy);
+      border-radius: 14px; padding: 36px; max-width: 900px;
+    }
+    .badge {
+      display: inline-block; background: #fff1e3; color: #9a4700; font-weight: 700; font-size: 0.78rem;
+      letter-spacing: 1.2px; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    .pilot p.body { color: var(--ink); font-size: 1.05rem; margin: 14px 0 26px; }
+    .pilot .note { color: var(--muted); font-size: 0.85rem; margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+
+    /* Software firms band */
+    .firms { display: flex; gap: 28px; align-items: center; justify-content: space-between; flex-wrap: wrap;
+      background: var(--navy); color: #fff; border-radius: 14px; padding: 32px 36px; }
+    .firms h2 { color: #fff; font-size: clamp(1.35rem, 2.4vw, 1.7rem); margin-bottom: 10px; }
+    .firms p { color: #c9d6e6; max-width: 680px; }
+
+    /* Founder */
+    .founder { display: grid; grid-template-columns: 300px 1fr; gap: 44px; align-items: center; }
+    .founder img { width: 100%; height: auto; border-radius: 16px; display: block; }
+    .founder p { font-size: 1.05rem; margin-bottom: 14px; color: var(--ink); }
+    .founder .name { font-family: Montserrat, system-ui, sans-serif; font-weight: 700; color: var(--navy); }
+    .li-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--blue-ink); text-decoration: none; margin-top: 6px; }
+    .li-link:hover { text-decoration: underline; }
+
+    /* Contact buttons */
+    .contact .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-wa { background: #fff; color: var(--navy); }
+    .btn-wa:hover { background: #e9f0f8; }
+
+    footer a { color: #c9d6e6; }
+    :focus-visible { outline: 3px solid #5CB0FF; outline-offset: 2px; }
+
+    @media (max-width: 900px) {
+      .founder { grid-template-columns: 1fr; gap: 24px; }
+      .founder img { max-width: 320px; }
+      .contact-grid { grid-template-columns: 1fr 1fr; }
+      .pilot { padding: 26px; }
+    }
+    @media (max-width: 520px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      .firms { padding: 26px 22px; }
+    }
   </style>
 </head>
 <body>
@@ -161,8 +225,9 @@
       <a class="logo" href="#top" aria-label="BPX Soft home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 64" class="logo-svg" role="img" aria-label="BPX Soft"><g transform="translate(0.00 1.92) scale(1.0027)"><path d="M18 54A42 42 0 0 1 74 14A260 260 0 0 0 18 54Z" fill="#FFFFFF"/><path d="M60 5A32 32 0 0 1 95 44A50 50 0 0 0 60 5Z" fill="#F57C00"/><rect x="7" y="44" width="8" height="8" fill="#FFFFFF"/><rect x="0" y="36" width="6" height="6" fill="#5AB0FF"/><rect x="0" y="50" width="5" height="5" fill="#19B8D5"/><rect x="10" y="33" width="4" height="4" fill="#5AB0FF"/></g><path d="M113.07617580750055 44.9V21.099999999999998H124.70484283546499Q129.18349707348798 21.099999999999998 131.45769206590074 22.799710708866243Q133.73188705831348 24.499421417732492 133.73188705831348 27.301484283546493Q133.73188705831348 29.165031432907 132.81094992412747 30.534999999999997Q131.89001278994147 31.904968567092993 130.28349067851724 32.65942141773249Q128.676968567093 33.41387426837199 126.60701864296553 33.41387426837199L127.24598721005853 32.00870431389551Q129.5005785822675 32.00870431389551 131.22610069369176 32.749672880988506Q132.951622805116 33.490641448081504 133.93352850639496 34.918352156947755Q134.91543420767397 36.346062865814005 134.91543420767397 38.3995471493605Q134.91543420767397 41.473031432907 132.50230208107524 43.1865157164535Q130.0891699544765 44.9 125.384842835465 44.9ZM118.54332126598743 40.76713158465207H124.992062865814Q127.11817580750053 40.76713158465207 128.23252156947757 40.05520084543681Q129.34686733145458 39.343270106221546 129.34686733145458 37.83031432907002Q129.34686733145458 36.31735855191849 128.23252156947757 35.595169954476475Q127.11817580750053 34.87298135703447 124.992062865814 34.87298135703447H118.14293128116194V30.861471493605023H124.02715716453501Q126.04366009104704 30.861471493605023 127.10349013657057 30.156282896163013Q128.16332018209408 29.451094298721003 128.16332018209408 28.047169954476477Q128.16332018209408 26.62976132668545 127.10349013657057 25.93131487101669Q126.04366009104704 25.232868415347927 124.02715716453501 25.232868415347927H118.54332126598743ZM138.74617580750052 44.9V21.099999999999998H149.03477996965097Q152.24368567092998 21.099999999999998 154.5618492304357 22.136710708866246Q156.88001278994145 23.17342141773249 158.1342077823542 25.11435855191849Q159.38840277476694 27.055295686104486 159.38840277476694 29.72723282029048Q159.38840277476694 32.378654238022975 158.1342077823542 34.312849230435724Q156.88001278994145 36.24704422284847 154.5618492304357 37.29049707348797Q152.24368567092998 38.33394992412747 149.03477996965097 38.33394992412747H141.80510708866245L144.2672584001734 35.86418859744201V44.9ZM144.2672584001734 36.460968567093 141.80510708866245 33.84875438976805H148.75045285063948Q151.27811294168652 33.84875438976805 152.54897442011705 32.76224506828528Q153.81983589854758 31.675735746802513 153.81983589854758 29.72723282029048Q153.81983589854758 27.75821417732495 152.54897442011705 26.671704855842183Q151.27811294168652 25.585195534359418 148.75045285063948 25.585195534359418H141.80510708866245L144.2672584001734 22.972981357034467ZM160.59179861261651 44.9 170.81 30.77353435941903 170.79651571645348 34.803824192499455 161.0208929113375 21.099999999999998H167.26127119011488L174.02486841534792 30.637534359419032L171.41381140255797 30.67153435941903L178.10295577715152 21.099999999999998H184.07191263819638L174.3373212659874 34.55937134185996V30.624628658140036L184.6434597875569 44.9H178.29462865814003L171.28484283546499 34.81085562540646L173.80093128116192 34.79737134185996L166.90662974203337 44.9Z" fill="#FFFFFF"/><path d="M202.80517190548449 45.23677541729894Q200.02039648818555 45.23677541729894 197.46922458270106 44.438361370041186Q194.91805267721656 43.639947322783435 193.41208779536092 42.37432625189681L194.95996488185563 38.953814220680684Q196.39353327552567 40.08783177975287 198.4993350314329 40.83084933882506Q200.60513678734011 41.57386689789725 202.8139648818556 41.57386689789725Q204.6804491654021 41.57386689789725 205.83190711034032 41.169237047474525Q206.98336505527854 40.76460719705181 207.52619314979404 40.06115803164968Q208.06902124430954 39.35770886624756 208.06902124430954 38.47605267721656Q208.06902124430954 37.385999999999996 207.29581422068065 36.73076663776284Q206.5226071970518 36.075533275525686 205.2755984175157 35.6725157164535Q204.02858963797962 35.269498157381314 202.51617559072187 34.93609288965966Q201.00376154346412 34.602687621938 199.48914925211358 34.14148937784522Q197.97453696076306 33.68029113375243 196.72752818122694 32.942696401474095Q195.48051940169086 32.20510166919575 194.707312378062 30.989308692824622Q193.93410535443311 29.773515716453495 193.93410535443311 27.8695157164535Q193.93410535443311 25.925947322783436 194.96788077173204 24.3141719054845Q196.001656189031 22.70239648818556 198.12621580316497 21.73281053544331Q200.25077541729894 20.76322458270106 203.5083262518968 20.76322458270106Q205.65589464556686 20.76322458270106 207.76506655105135 21.302828094515498Q209.87423845653586 21.84243160632993 211.4482033383915 22.866828094515494L210.04072274008237 26.3125471493605Q208.450343810969 25.339736613917186 206.75693854324734 24.882934858009968Q205.06353327552569 24.426133102102753 203.46992976371124 24.426133102102753Q201.66265250379362 24.426133102102753 200.5089963147626 24.866961196618252Q199.35534012573163 25.30778929113375 198.82951203121613 26.032634944721437Q198.30368393670062 26.757480598309126 198.30368393670062 27.66874029915456Q198.30368393670062 28.75439648818556 199.07689096032948 29.407431606329936Q199.85009798395836 30.06046672447431 201.09710676349448 30.446484283546496Q202.34411554303057 30.832501842618683 203.8587278343811 31.17851062215478Q205.37334012573163 31.524519401690874 206.88575417298938 31.970915889876434Q208.39816822024713 32.41731237806199 209.64517699978322 33.14010535443312Q210.8921857793193 33.86289833080424 211.6653928029482 35.07649306308259Q212.43859982657705 36.29008779536093 212.43859982657705 38.16008779536094Q212.43859982657705 40.069656189031 211.3900226533709 41.68143160632994Q210.34144548016474 43.293207023628874 208.20428235421633 44.264991220463905Q206.06711922826793 45.23677541729894 202.80517190548449 45.23677541729894ZM224.23953327552567 45.12158595274225Q221.44573695490416 45.12158595274225 219.25988603652428 43.92499122046391Q217.07403511814437 42.72839648818556 215.81325092130933 40.62085460925645Q214.5524667244743 38.513312730327335 214.5524667244743 35.81582161825276Q214.5524667244743 33.08763862995881 215.8187912433528 30.999162056192798Q217.0851157622313 28.910685482426786 219.25894558976512 27.717576103450547Q221.43277541729893 26.52446672447431 224.23953327552567 26.52446672447431Q227.04629113375242 26.52446672447431 229.23877478876187 27.715656897582047Q231.43125844377136 28.906847070689786 232.6789291351742 30.991972195401846Q233.92659982657705 33.07709732011391 233.92659982657705 35.816172349333996Q233.92659982657705 38.52441404725775 232.682815629742 40.62640526772165Q231.43903143290697 42.72839648818556 229.2354991433746 43.92499122046391Q227.03196685384222 45.12158595274225 224.23953327552567 45.12158595274225ZM224.23953327552567 41.50586689789724Q225.80001755907216 41.50586689789724 227.01288077173206 40.81663353566009Q228.22574398439193 40.127400173422934 228.92977910253632 38.83554574029915Q229.63381422068068 37.54369130717537 229.63381422068068 35.81710177834305Q229.63381422068068 34.063964881855625 228.92977910253632 32.79130869282463Q228.22574398439193 31.518652503793625 227.01288077173206 30.82941914155647Q225.80001755907216 30.140185779319314 224.2543350314329 30.140185779319314Q222.70865250379362 30.140185779319314 221.49578929113375 30.82941914155647Q220.28292607847385 31.518652503793625 219.56408920442226 32.79130869282463Q218.84525233037067 34.063964881855625 218.84525233037067 35.81710177834305Q218.84525233037067 37.54369130717537 219.56408920442226 38.83554574029915Q220.28292607847385 40.127400173422934 221.49369963147623 40.81663353566009Q222.70447318447862 41.50586689789724 224.23953327552567 41.50586689789724ZM238.2152948189898 44.9V25.739824409278125Q238.2152948189898 22.87591220463906 239.9006386299588 21.1631631259484Q241.5859824409278 19.450414047257745 244.73508411012355 19.450414047257745Q245.8406700628658 19.450414047257745 246.8448419683503 19.686215803164963Q247.8490138738348 19.922017559072184 248.5509963147626 20.427621070886623L247.36627357468024 23.604564708432687Q246.90346303923693 23.256943637546062 246.29864372425752 23.061736613917187Q245.6938244092781 22.866529590288312 245.04020333839148 22.866529590288312Q243.72094363754604 22.866529590288312 243.03332256665942 23.598555928896594Q242.3457014957728 24.330582267504873 242.3457014957728 25.778220897463687V27.846361370041183L242.46528744851506 29.735410362020374V44.9ZM235.25084565358767 30.267683936700628V26.877947322783434H247.3390138738348V30.267683936700628ZM256.6822735746802 45.12158595274225Q253.69877541729892 45.12158595274225 252.06003511814436 43.579422826793845Q250.4212948189898 42.03725970084543 250.4212948189898 39.024158031649684V22.741673748103185H254.67128744851505V38.92655451983525Q254.67128744851505 40.220607197051805 255.3375120312161 40.93343529156731Q256.00373661391717 41.64626338608281 257.21659982657707 41.64626338608281Q258.6170489919792 41.64626338608281 259.57227357468025 40.89943529156731L260.78659982657706 43.92836137004119Q260.0210138738348 44.5271719054845 258.928031432907 44.82437892911338Q257.8350489919792 45.12158595274225 256.6822735746802 45.12158595274225ZM247.45684565358766 30.135789291133747V26.746052677216557H259.54501387383476V30.135789291133747Z" fill="#5AB0FF"/></svg></a>
       <nav>
         <a class="link" href="#services" data-lang="en">Services</a><a class="link" href="#services" data-lang="es">Servicios</a>
+        <a class="link" href="#immex">IMMEX</a>
         <a class="link" href="#models" data-lang="en">How we work</a><a class="link" href="#models" data-lang="es">Esquemas</a>
-        <a class="link" href="#why" data-lang="en">Why BPX</a><a class="link" href="#why" data-lang="es">Por qué BPX</a>
+        <a class="link" href="#founder" data-lang="en">Founder</a><a class="link" href="#founder" data-lang="es">Fundador</a>
         <a class="link" href="#contact" data-lang="en">Contact</a><a class="link" href="#contact" data-lang="es">Contacto</a>
         <div class="lang" role="group" aria-label="Language / Idioma">
           <button id="btn-en" onclick="setLang('en')">EN</button>
@@ -183,12 +248,14 @@
         <p class="lead" data-lang="es">BPX Soft ofrece desarrollo full-stack de nivel senior, arquitectura de bases de datos y liderazgo técnico a empresas en ambos lados de la frontera que necesitan resultados inmediatos, sin los tiempos de reclutamiento ni el costo fijo de un empleado de planta.</p>
 
         <div class="actions">
-          <a class="btn btn-primary" href="#contact" data-lang="en">Let's discuss your project</a>
-          <a class="btn btn-primary" href="#contact" data-lang="es">Hablemos de tu proyecto</a>
+          <a class="btn btn-primary" href="mailto:juan@bpxsoft.com?subject=Diagn%C3%B3stico%20sin%20costo%20%2F%20Free%20assessment" data-lang="en">Book a free 30-minute assessment</a>
+          <a class="btn btn-primary" href="mailto:juan@bpxsoft.com?subject=Diagn%C3%B3stico%20sin%20costo%20%2F%20Free%20assessment" data-lang="es">Agenda un diagnóstico sin costo de 30 minutos</a>
           <a class="btn btn-ghost" href="#services" data-lang="en">See our services</a>
           <a class="btn btn-ghost" href="#services" data-lang="es">Ver servicios</a>
         </div>
 
+        <p class="specialty" data-lang="en">Manufacturing · IMMEX · Integration · AI</p>
+        <p class="specialty" data-lang="es">Manufactura · IMMEX · Integración · IA</p>
         <p class="trust" data-lang="en"><b>20+ years</b> in .NET, SQL Server &amp; enterprise systems · <b>Headquartered in Cd. Juárez</b>, serving the Borderplex · English and Spanish</p>
         <p class="trust" data-lang="es"><b>Más de 20 años</b> en .NET, SQL Server y sistemas empresariales · <b>Sede en Cd. Juárez</b>, cobertura Borderplex · Español e inglés</p>
       </div>
@@ -240,6 +307,40 @@
             <p data-lang="es">Revisiones de arquitectura, mentoría a equipos internos, entrega bajo Scrum, pruebas automatizadas e ingeniería acelerada con IA bajo estrictos controles de calidad.</p>
             <div class="tags"><span>Architecture reviews</span><span>Scrum</span><span>xUnit</span><span>NUnit</span><span>MSTest</span></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMMEX PILOT -->
+    <section class="block alt" id="immex">
+      <div class="wrap">
+        <div class="pilot">
+          <span class="badge" data-lang="en">IMMEX · Pilot program</span>
+          <span class="badge" data-lang="es">IMMEX · Programa piloto</span>
+          <h2 id="immex-title-en" data-lang="en">Annex 24 Discrepancy Assessment for IMMEX companies</h2>
+          <h2 id="immex-title-es" data-lang="es">Diagnóstico de Discrepancias Anexo 24</h2>
+          <p class="body" data-lang="en">Under Mexico's 2026 customs reform, balances are no longer enough: companies must show, line by line, that their Data Stage, Annex 24, Annex 30, ERP and supporting documents match. Today this is done by hand in spreadsheets. We are building a service that reconciles this data automatically and delivers a list of discrepancies with evidence and an exposure range, validated by a foreign-trade specialist. We don't replace your system or your customs broker: it's an independent second opinion, before the SAT's.</p>
+          <p class="body" data-lang="es">Con la reforma aduanera 2026 ya no basta con tener saldos: hay que demostrar, partida por partida, que el Data Stage, el Anexo 24, el Anexo 30, el ERP y los documentos coinciden. Hoy eso se hace a mano, en Excel. Estamos desarrollando un servicio que concilia esa información automáticamente y entrega la lista de discrepancias con su evidencia y un rango de exposición, validada por un especialista en comercio exterior. No reemplazamos su sistema ni a su agente aduanal: es una segunda opinión independiente, antes de que llegue la del SAT.</p>
+          <a class="btn btn-primary" href="mailto:juan@bpxsoft.com?subject=Piloto%20Anexo%2024" data-lang="en">Join the pilot program</a>
+          <a class="btn btn-primary" href="mailto:juan@bpxsoft.com?subject=Piloto%20Anexo%2024" data-lang="es">Quiero participar en el piloto</a>
+          <p class="note" data-lang="en">This is an independent data-consistency review, not legal advice.</p>
+          <p class="note" data-lang="es">Este diagnóstico es una revisión independiente de consistencia de la información; no constituye una opinión legal.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFTWARE FIRMS -->
+    <section class="block" id="firms" style="padding-bottom:0">
+      <div class="wrap">
+        <div class="firms">
+          <div>
+            <h2 data-lang="en">For software firms and IT teams</h2>
+            <h2 data-lang="es">Para software factories y equipos de TI</h2>
+            <p data-lang="en">Does your team have more projects than engineers? I join your .NET, data or cloud projects as a senior engineer, in your time zone and in English or Spanish: by project, by the hour or with dedicated monthly capacity.</p>
+            <p data-lang="es">¿Tu equipo tiene más proyectos que ingenieros? Me integro como ingeniero senior a tus proyectos .NET, de datos o de nube, en tu mismo horario y en español o inglés: por proyecto, por hora o con capacidad mensual dedicada.</p>
+          </div>
+          <a class="btn btn-primary" href="#models" data-lang="en">See engagement models</a>
+          <a class="btn btn-primary" href="#models" data-lang="es">Ver esquemas de colaboración</a>
         </div>
       </div>
     </section>
@@ -302,6 +403,7 @@
           <li>Warehousing, manufacturing, automotive &amp; healthcare domain depth</li>
           <li>Senior productivity from day one</li>
           <li>Direct accountability with the principal engineer</li>
+          <li>Nearshore without the distance: same time zone as the U.S., bilingual, minutes from El Paso.</li>
         </ul>
         <ul data-lang="es">
           <li>Más de 20 años en .NET, SQL Server y sistemas empresariales</li>
@@ -309,6 +411,7 @@
           <li>Experiencia en almacenamiento, manufactura, automotriz y salud</li>
           <li>Productividad senior desde el primer día</li>
           <li>Responsabilidad directa con el ingeniero principal</li>
+          <li>Nearshoring sin la distancia: mismo horario que EE.UU., bilingüe y a minutos de El Paso.</li>
         </ul>
       </div>
     </section>
@@ -344,6 +447,28 @@
       </div>
     </section>
 
+    <!-- FOUNDER -->
+    <section class="block alt" id="founder">
+      <div class="wrap founder">
+        <img src="assets/juan-munoz.jpg" width="600" height="600" loading="lazy"
+             data-alt-en="Juan Muñoz, founder of BPX Soft, working at his laptop"
+             data-alt-es="Juan Muñoz, fundador de BPX Soft, trabajando en su laptop"
+             alt="Juan Muñoz, founder of BPX Soft, working at his laptop">
+        <div>
+          <div class="eyebrow" data-lang="en">Founder</div>
+          <div class="eyebrow" data-lang="es">Fundador</div>
+          <h2 data-lang="en">Work directly with the engineer</h2>
+          <h2 data-lang="es">Trabaja directamente con el ingeniero</h2>
+          <p data-lang="en"><span class="name">Juan Muñoz, founder.</span> Electrical &amp; Computer Engineer with 20+ years building software and test systems for companies such as Bosch, Delphi, HP/HPE and Gainwell Technologies, across manufacturing, automotive and healthcare. With BPX Soft, you work directly with the person who designs and builds your solution.</p>
+          <p data-lang="es"><span class="name">Juan Muñoz, fundador.</span> Ingeniero en Electrónica y Computación con más de 20 años desarrollando software y sistemas de prueba para empresas como Bosch, Delphi, HP/HPE y Gainwell Technologies, en manufactura, automotriz y salud. Con BPX Soft trabajas directamente con quien diseña y construye tu solución.</p>
+          <a class="li-link" href="https://www.linkedin.com/in/juan-munoz-b06b5225" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            <span data-lang="en">Connect on LinkedIn</span><span data-lang="es">Conecta en LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- CONTACT -->
     <section class="contact" id="contact">
       <div class="wrap">
@@ -364,6 +489,10 @@
             <a href="tel:+526565337856">+52 656 533 7856</a>
           </div>
           <div class="contact-item">
+            <div class="k">WhatsApp</div>
+            <a href="https://wa.me/526565337856" target="_blank" rel="noopener">+52 656 533 7856</a>
+          </div>
+          <div class="contact-item">
             <div class="k" data-lang="en">Location</div>
             <div class="k" data-lang="es">Ubicación</div>
             <span class="v" data-lang="en">Cd. Juárez · Borderplex region</span>
@@ -371,8 +500,12 @@
           </div>
         </div>
 
-        <a class="btn btn-primary" href="mailto:juan@bpxsoft.com?subject=BPX%20Soft%20inquiry" data-lang="en">Email us about your project</a>
-        <a class="btn btn-primary" href="mailto:juan@bpxsoft.com?subject=Consulta%20BPX%20Soft" data-lang="es">Escríbenos sobre tu proyecto</a>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:juan@bpxsoft.com?subject=BPX%20Soft%20inquiry" data-lang="en">Email us about your project</a>
+          <a class="btn btn-primary" href="mailto:juan@bpxsoft.com?subject=Consulta%20BPX%20Soft" data-lang="es">Escríbenos sobre tu proyecto</a>
+          <a class="btn btn-wa" href="https://wa.me/526565337856" target="_blank" rel="noopener" data-lang="en">Message on WhatsApp</a>
+          <a class="btn btn-wa" href="https://wa.me/526565337856" target="_blank" rel="noopener" data-lang="es">Escríbenos por WhatsApp</a>
+        </div>
       </div>
     </section>
   </main>
@@ -380,8 +513,8 @@
   <footer>
     <div class="wrap">
       <span>&copy; <span id="year"></span> BPX Soft · <span data-lang="en">HQ Cd. Juárez · Borderplex Region</span><span data-lang="es">Sede Cd. Juárez · Región Borderplex</span></span>
-      <span data-lang="en">Software Consulting · Custom Quotes on Request</span>
-      <span data-lang="es">Consultoría de Software · Cotizaciones a la medida</span>
+      <span data-lang="en">Software Engineering &amp; Consulting · <a href="aviso-de-privacidad.html">Privacy notice</a></span>
+      <span data-lang="es">Ingeniería y consultoría de software · <a href="aviso-de-privacidad.html">Aviso de privacidad</a></span>
     </div>
   </footer>
 
@@ -390,8 +523,13 @@
       document.documentElement.lang = lang;
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.querySelectorAll('img[data-alt-en]').forEach(function (img) {
+        img.alt = img.getAttribute('data-alt-' + lang);
+      });
+      try { localStorage.setItem('bpx-lang', lang); } catch (e) {}
     }
-    var start = (navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+    var saved = null; try { saved = localStorage.getItem('bpx-lang'); } catch (e) {}
+    var start = saved || ((navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
     setLang(start);
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
